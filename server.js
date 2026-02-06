@@ -8,9 +8,9 @@ const nodemailer = require('nodemailer');
 const { send } = require('process');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
-const PAYSTACK_SECRET = process.env.PAYSTACK_SECRET_KEY || '';
+const PORT = process.env.PORT;
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD ;
+const PAYSTACK_SECRET = process.env.PAYSTACK_SECRET_KEY;
 const GMAIL_USER = process.env.GMAIL_USER;
 const GMAIL_APP_PASSWORD = process.env.GMAIL_APP_PASSWORD;
 
